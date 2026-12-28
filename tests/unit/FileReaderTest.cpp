@@ -5,6 +5,7 @@
 #include <string>
 #include <unistd.h>
 
+#include "core/Error.hpp"
 #include "core/FileReader.hpp"
 
 namespace {
