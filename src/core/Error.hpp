@@ -19,6 +19,7 @@ enum class NetError {
     SendFailed,
     TimerCreateFailed,
     TimerSetFailed,
+    EventFdCreateFailed,
     EpollCreateFailed,
     EpollCtlFailed,
     EpollWaitFailed,
